@@ -84,7 +84,6 @@ Prawidłowe złożenie wniosku zostanie potwierdzone taką odpowiedzią:
 Zarząd FDO:
 Vikisio - @viksio
 Rote - @rotekojote
-Cudius - @cudius
 
 Developerzy FDO:
 An3mo - @a3mo
