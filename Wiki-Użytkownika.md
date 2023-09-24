@@ -78,9 +78,17 @@ Prawidłowe złożenie wniosku zostanie potwierdzone taką odpowiedzią:
 
 ### Gotowe! W wiadomości prywatnej otrzymasz informacje o statusie twojego wniosku a także jego akceptacji.
 
-## Pytania?
 
-Możesz skontaktować się poprzez Administrację lub w wiadomości prywatnej do `@a3mo` lub jednego z członków zarządu FDO.
+# Jeżeli masz jakieś pytania, skontaktuj się z Zarządem FDO bądź Developerami Projektu:
+
+Zarząd FDO:
+Vikisio - @viksio
+Rote - @rotekojote
+Cudius - @cudius
+
+Developerzy FDO:
+An3mo - @a3mo
+Rawir - @rawir
 
 ##
 `Created with passion by Rawiros & An3mo from A3 Team ~ 2023`
