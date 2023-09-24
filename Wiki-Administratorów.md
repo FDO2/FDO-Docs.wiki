@@ -178,7 +178,6 @@ Aby odrzucić bądź zaakceptować, administrator musi posiadać rolę Weryfikat
 Zarząd FDO:
 Vikisio - @viksio
 Rote - @rotekojote
-Cudius - @cudius
 
 Developerzy FDO:
 An3mo - @a3mo
